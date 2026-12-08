@@ -2,6 +2,8 @@
 
 Pulsars and pulsar candidates identified in FAST data.
 
+[FAST Pulsar Catalog](https://lintian233.github.io/fast-pulsar-cands/)
+
 ## Discovery of Five New Pulsars in FAST Archival Data
 
 | Source | Period (s) | DM (pc cm<sup>−3</sup>) | FFT | FFA | Single pulse | Files | Notes |
