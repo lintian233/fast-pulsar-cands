@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Five new pulsars, other pulsar search results, and a fast radio burst from FAST data.">
+  <meta name="theme-color" content="#f1f5f8">
+  <title>Five New Pulsars in FAST Data</title>
+  <link rel="stylesheet" href="catalog/vendor/basecoat-1.4.5.css">
+  <link rel="stylesheet" href="catalog/style.css">
+  <script src="catalog/sources.js" defer></script>
+  <script src="catalog/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#discoveries">Skip to discoveries</a>
+  <header class="site-header">
+    <div class="site-width header-inner">
+      <nav class="section-nav" aria-label="Sections">
+        <a href="#discoveries">Discoveries</a>
+        <a href="#other-publications">Other projects</a>
+        <a href="#frb">FRB</a>
+        <a href="#withdrawn">Withdrawn</a>
+        <a href="#software">Software</a>
+      </nav>
+      <a class="github-link" href="https://github.com/lintian233/fast-pulsar-cands" aria-label="GitHub repository">GitHub</a>
+    </div>
+  </header>
+
+  <main class="site-width">
+    <section class="research-section discoveries" id="discoveries" aria-labelledby="discoveries-title">
+      <div class="section-heading">
+        <h1 id="discoveries-title">Discovery of Five New Pulsars in FAST Archival Data</h1>
+      </div>
+      <div class="table-scroll" role="region" aria-label="Five new pulsars source table" tabindex="0">
+        <table class="source-table pulsar-table" role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Name</th>
+              <th scope="col" role="columnheader" class="numeric">DM <span class="unit">(pc cm<sup>−3</sup>)</span></th>
+              <th scope="col" role="columnheader" class="numeric">Period <span class="unit">(ms)</span></th>
+              <th scope="col" role="columnheader">Obs date</th>
+              <th scope="col" role="columnheader" title="First detection in our search">Discovery date</th>
+              <th scope="col" role="columnheader" title="Right ascension (J2000)">RA</th>
+              <th scope="col" role="columnheader" title="Declination (J2000)">DEC</th>
+              <th scope="col" role="columnheader">Project</th>
+            </tr>
+          </thead>
+          <tbody id="discovery-rows" role="rowgroup"></tbody>
+        </table>
+      </div>
+      <p class="discovery-footnote" id="discovery-confirmation"><span aria-hidden="true">†</span> Confirmed in FAST observations at another epoch.</p>
+      <noscript><p class="notice">See the source measurements and diagnostic plots in the <a href="https://github.com/lintian233/fast-pulsar-cands#readme">repository catalog</a>.</p></noscript>
+    </section>
+
+    <section class="research-section" id="other-publications" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Other Publications and Projects</h2>
+        <div class="table-tools">
+          <label class="search">
+            <span class="visually-hidden">Search by source name, project, or record ID</span>
+            <input class="input catalog-search" id="source-search" type="search" placeholder="Search sources" autocomplete="off">
+          </label>
+          <label class="mobile-sort">
+            <span class="visually-hidden">Sort sources</span>
+            <select class="input catalog-search" id="mobile-sort">
+              <option value="">Sort by</option>
+              <option value="name:1">Name</option>
+              <option value="discovery:-1">Newest detections</option>
+              <option value="dm:1">DM ascending</option>
+              <option value="period:1">Period ascending</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="table-scroll" role="region" aria-label="Other publications and projects source table" tabindex="0">
+        <table class="source-table pulsar-table" id="source-table" role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader"><button type="button" data-sort="name">Name</button></th>
+              <th scope="col" role="columnheader" class="numeric"><button type="button" data-sort="dm">DM <span class="unit">(pc cm<sup>−3</sup>)</span></button></th>
+              <th scope="col" role="columnheader" class="numeric"><button type="button" data-sort="period">Period <span class="unit">(ms)</span></button></th>
+              <th scope="col" role="columnheader"><button type="button" data-sort="observation">Obs date</button></th>
+              <th scope="col" role="columnheader"><button type="button" data-sort="discovery" title="First detection in our search">Discovery date</button></th>
+              <th scope="col" role="columnheader"><button type="button" data-sort="ra" title="Right ascension (J2000)">RA</button></th>
+              <th scope="col" role="columnheader"><button type="button" data-sort="dec" title="Declination (J2000)">DEC</button></th>
+              <th scope="col" role="columnheader"><button type="button" data-sort="project">Project</button></th>
+            </tr>
+          </thead>
+          <tbody id="source-rows" role="rowgroup"></tbody>
+        </table>
+      </div>
+      <p class="visually-hidden" id="search-status" role="status" aria-atomic="true"></p>
+    </section>
+
+    <section class="research-section" id="frb" aria-labelledby="frb-title">
+      <div class="section-heading">
+        <h2 id="frb-title">Fast Radio Burst</h2>
+      </div>
+      <div class="table-scroll" role="region" aria-label="Fast radio burst source table" tabindex="0">
+        <table class="source-table frb-table" role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader" data-field="name">Name</th>
+              <th scope="col" role="columnheader" data-field="dm" class="numeric">DM <span class="unit">(pc cm<sup>−3</sup>)</span></th>
+              <th scope="col" role="columnheader" data-field="observation">Obs date</th>
+              <th scope="col" role="columnheader" data-field="discovery">Discovery date</th>
+              <th scope="col" role="columnheader" data-field="ra" title="Representative FAST beam center (J2000)">RA</th>
+              <th scope="col" role="columnheader" data-field="dec" title="Representative FAST beam center (J2000)">DEC</th>
+              <th scope="col" role="columnheader" data-field="bursts">Bursts</th>
+            </tr>
+          </thead>
+          <tbody id="frb-rows" role="rowgroup"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="research-section withdrawn" id="withdrawn" aria-labelledby="withdrawn-title" aria-describedby="withdrawn-summary">
+      <h2 id="withdrawn-title">Withdrawn Candidates</h2>
+      <p class="withdrawn-summary" id="withdrawn-summary">We reviewed these candidates and judged them to be false positives.</p>
+      <div class="table-scroll" role="region" aria-label="Withdrawn candidate table" tabindex="0">
+        <table class="source-table pulsar-table" role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col" role="columnheader">Candidate</th>
+              <th scope="col" role="columnheader" class="numeric">DM <span class="unit">(pc cm<sup>−3</sup>)</span></th>
+              <th scope="col" role="columnheader" class="numeric">Period <span class="unit">(ms)</span></th>
+              <th scope="col" role="columnheader">Obs date</th>
+              <th scope="col" role="columnheader">Detection date</th>
+              <th scope="col" role="columnheader" title="Right ascension (J2000)">RA</th>
+              <th scope="col" role="columnheader" title="Declination (J2000)">DEC</th>
+              <th scope="col" role="columnheader">Project</th>
+            </tr>
+          </thead>
+          <tbody id="withdrawn-rows" role="rowgroup"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="research-section software" id="software" aria-labelledby="software-title">
+      <h2 id="software-title">Search Software</h2>
+      <ul class="software-links">
+        <li><a href="https://github.com/ewanbarr/peasoup">Peasoup</a></li>
+        <li><a href="https://github.com/scottransom/presto">PRESTO</a></li>
+        <li><a href="https://github.com/lintian233/gaffa">gaffa</a></li>
+        <li><a href="https://github.com/lintian233/astroflow">AstroFlow</a></li>
+        <li><a href="https://github.com/ypmen/TransientX">TransientX</a></li>
+      </ul>
+    </section>
+
+    <section class="research-section contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <address class="contact-links">
+        <a href="mailto:lingh@bao.ac.cn">lingh@bao.ac.cn</a>
+        <a href="mailto:jlzhang@bao.ac.cn">jlzhang@bao.ac.cn</a>
+      </address>
+    </section>
+  </main>
+
+  <template id="record-template">
+    <tr class="detail-row" role="row">
+      <td class="detail-cell" role="cell">
+        <section class="record-detail" id="source-detail">
+          <div class="plot-viewer">
+            <div class="plot-toolbar">
+              <div class="plot-controls" role="group" aria-label="Diagnostic plot"></div>
+              <div class="plot-actions">
+                <a class="original-link" target="_blank" rel="noopener">Open original</a>
+                <button class="detail-toggle" type="button" aria-expanded="false" aria-controls="observation-detail">Detail</button>
+              </div>
+            </div>
+            <section class="observation-detail" id="observation-detail" aria-label="Observation details" hidden>
+              <dl class="observation-facts"></dl>
+              <div class="burst-measurements" role="region" aria-label="Per-beam measurements" tabindex="0" hidden>
+                <table class="burst-table" role="table" aria-label="Burst measurements">
+                  <thead role="rowgroup">
+                    <tr role="row">
+                      <th scope="col" role="columnheader" data-field="beam">Beam</th>
+                      <th scope="col" role="columnheader" data-field="dm" class="numeric">DM <span class="unit">(pc cm<sup>−3</sup>)</span></th>
+                      <th scope="col" role="columnheader" data-field="ra">Beam RA</th>
+                      <th scope="col" role="columnheader" data-field="dec">Beam DEC</th>
+                    </tr>
+                  </thead>
+                  <tbody role="rowgroup"></tbody>
+                </table>
+              </div>
+              <dl class="observation-note">
+                <dt>Note</dt>
+                <dd></dd>
+              </dl>
+            </section>
+            <figure class="plot-figure" aria-busy="true">
+              <img alt="" decoding="async" hidden>
+              <p class="plot-message" role="status">Loading diagnostic…</p>
+            </figure>
+          </div>
+        </section>
+      </td>
+    </tr>
+  </template>
+</body>
+</html>

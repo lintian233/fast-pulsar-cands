@@ -1,12 +1,12 @@
 # fast-pulsar-cands
 
-Pulsars and pulsar candidates identified in FAST archival data.
+Pulsars and pulsar candidates identified in FAST data.
 
 ## Discovery of Five New Pulsars in FAST Archival Data
 
 | Source | Period (s) | DM (pc cm<sup>−3</sup>) | FFT | FFA | Single pulse | Files | Notes |
 |---|---:|---:|---|---|---|---|---|
-| J1843-0411h&#42; | 0.479486 | 300.3 | [FFT](plots/PSR01/prepfold.png) | [FFA](plots/PSR01/ffa.png) | [Single pulse](plots/PSR01/PSR01_single01.png) | [All](plots/PSR01) | — |
+| J1843-0411h&#42; | 0.479486 | 300.3 | [FFT](plots/PSR01/prepfold.png) | [FFA](plots/PSR01/ffa.png) | [Single pulse](plots/PSR01/PSR01_single01.png) | [All](plots/PSR01) | [GPPS counterpart J1843-0410g (gpps0874)](http://zmtt.bao.ac.cn/GPPS/GPPSnewPSR.html#:~:text=J1843-0410g) |
 | J1845-0516h | 0.154288 | 486.0 | — | [FFA](plots/PSR04/PSR04_ffa.png) | — | [All](plots/PSR04) | — |
 | J1833-0705h | 0.396887 | 475.8 | [FFT](plots/PSR05/PSR05_prepfold.png) | [FFA](plots/PSR05/PSR05_ffa.png) | — | [All](plots/PSR05) | — |
 | J1852+0028h&#42; | 2.576370 | 815.8 | [FFT](plots/PSR06/PSR06_prepfold.png) | [FFA](plots/PSR06/PSR06_ffa.png) | — | [All](plots/PSR06) | — |
@@ -35,13 +35,13 @@ Pulsars and pulsar candidates identified in FAST archival data.
 | J1828-1135h | 0.137836 | 724.000 | [FFT](plots/PSR03/PSR03_prepflod.png) | [FFA](plots/PSR03/PSR03_FFA.png) | — | [All](plots/PSR03) | — |
 | J1845-0521h | 0.8441289 | 470.848 | — | [FFA](plots/PSR09/PSR09_FFA.png) | — | [All](plots/PSR09) | — |
 | J1826-1256 | 0.110267203 | 147.946 | [FFT](plots/PSR11/prepfold_PSR11.png) | [FFA](plots/PSR11/FFA_PSR11.png) | — | [All](plots/PSR11) | Fermi gamma pulsar |
-| J1839-0553h | 1.1739824 | 53.095 | [FFT](plots/PSR12/PSR12_prepfold.png) | [FFA](plots/PSR12/PSR12_ffa.png) | — | [All](plots/PSR12) | Earlier detection by [Pulsar Gleaners](https://github.com/astro-sjgao/PulsarGleaners) as [J1839-0551t](https://astro-sjgao.github.io/PulsarGleaners/) (2025-10-07) |
-| J0235+5650h | 0.1093118 | 66.741 | [FFT](plots/PSR13/PSR13_prepfold.png) | [FFA](plots/PSR13/PSR13_ffa.png) | — | [All](plots/PSR13) | — |
+| J1839-0553h | 1.1739824 | 53.095 | [FFT](plots/PSR12/PSR12_prepfold.png) | [FFA](plots/PSR12/PSR12_ffa.png) | — | [All](plots/PSR12) | [Fermi-LAT target 3FHL J1839.4-0553 (unassociated in 3FHL)](https://fermi.gsfc.nasa.gov/ssc/data/access/lat/3FHL/)<br>[Other detection](https://astro-sjgao.github.io/PulsarGleaners/) |
+| J0235+5650h | 0.1093118 | 66.741 | [FFT](plots/PSR13/PSR13_prepfold.png) | [FFA](plots/PSR13/PSR13_ffa.png) | — | [All](plots/PSR13) | [Fermi-LAT counterpart 4FGL J0235.3+5650 (PSR J0235+5649)](https://confluence.slac.stanford.edu/pages/viewpage.action?pageId=757110092#:~:text=PSR%20J0235%2B5649) |
 | J1846-0513h | 0.280747874 | 265.000 | [FFT](plots/PSR14/PSR14_prepfold.jpg) | [FFA](plots/PSR14/PSR14_ffa.jpg) | — | [All](plots/PSR14) | — |
-| J0039.1+6257h | 0.002640457 | 69.600 | [FFT](plots/PSR16/PSR16_prepfold.png) | [FFA](plots/PSR16/PSR16_ffa.png) | — | [All](plots/PSR16) | Earlier detection by [GRASP](https://0s11song.github.io/GRASP-Pulsar-Candidates/) as J0039+6257 (2026-02-20) |
+| J0039.1+6257h | 0.002640457 | 69.600 | [FFT](plots/PSR16/PSR16_prepfold.png) | [FFA](plots/PSR16/PSR16_ffa.png) | — | [All](plots/PSR16) | [Fermi-LAT target 4FGL J0039.1+6257 (unassociated in 4FGL-DR4)](https://fermi.gsfc.nasa.gov/ssc/data/access/lat/14yr_catalog/)<br>[Other detection](https://0s11song.github.io/GRASP-Pulsar-Candidates/) |
 | J2129+1210h | 0.011133347 | 30.500 | [FFT](plots/PSR17/PSR17_prepfold.png) | [FFA](plots/PSR17/PSR17_ffa.png) | — | [All](plots/PSR17) | — |
 | J2034+3632 | 0.003650255 | 15.900 | [FFT](plots/PSR18/PSR18_prepfold.png) | [FFA](plots/PSR18/PSR18_ffa.png) | — | [All](plots/PSR18) | Fermi gamma pulsar |
-| J2238+5903h | 0.162765677 | 247.500 | [FFT](plots/PSR19/PSR19_prepfold.png) | [FFA](plots/PSR19/PSR19_ffa.png) | — | [All](plots/PSR19) | — |
+| J2238+5903h | 0.162765677 | 247.500 | [FFT](plots/PSR19/PSR19_prepfold.png) | [FFA](plots/PSR19/PSR19_ffa.png) | — | [All](plots/PSR19) | [arXiv:2607.08596](https://arxiv.org/abs/2607.08596)<br>[ApJ (Zhang et al. 2026)](https://doi.org/10.3847/1538-4357/aebe13) |
 | J0242-1020h | -- | 23.385 | — | — | [Single pulse](plots/PSR20/PSR20_singlepulse.png) | [All](plots/PSR20) | single pulse |
 | J0153-0818h | -- | 30.067 | — | — | [Single pulse](plots/PSR21/PSR21_single_pulse.png) | [All](plots/PSR21) | single pulse |
 
@@ -65,6 +65,12 @@ Pulsars and pulsar candidates identified in FAST archival data.
 | J0153-0818h | N2024_1 | 01:53:12.11 | -08:18:20.79 | DEC-082929-6 | 2024-12-05 | 2026-06-08 | M18 |
 
 </details>
+
+## Fast radio burst candidates
+
+| Source | Observation date | First detection in our search | Associated beams | Bursts | Single pulse |
+|---|---|---|---|---:|---|
+| FRB20241112A | 2024-11-12 | 2026-06-10 | M17, M18, M19 | 3 | [Single pulse](plots/FRB01/FRB01_01.png) |
 
 ## Withdrawn candidates
 
