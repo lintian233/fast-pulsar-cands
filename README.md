@@ -2,7 +2,9 @@
 
 Pulsars and pulsar candidates identified in FAST data.
 
-[FAST Pulsar Catalog](https://lintian233.github.io/fast-pulsar-cands/)
+Visit the **FAST Pulsar Catalog** for detailed source information, including observation records, diagnostic plots, and notes on related detections.
+
+<https://lintian233.github.io/fast-pulsar-cands/>
 
 ## Discovery of Five New Pulsars in FAST Archival Data
 
